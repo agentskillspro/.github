@@ -1,12 +1,48 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agentskillspro/.github/main/profile/assets/wordmark-dark.png">
+    <img src="https://raw.githubusercontent.com/agentskillspro/.github/main/profile/assets/wordmark-light.png" alt="AgentSkillsPro" width="440">
+  </picture>
+</p>
 
-<!--
+<p align="center"><b>Agent Skills, tested.</b><br>
+We lint, security-scan and evaluate public <code>SKILL.md</code> across LLMs, and publish the data.</p>
 
-**Here are some ideas to get you started:**
+<p align="center">
+  <a href="https://agentskillspro.com">agentskillspro.com</a> ·
+  <a href="https://huggingface.co/agentskillspro">Datasets on Hugging Face</a> ·
+  <a href="mailto:contact@agentskillspro.com">contact@agentskillspro.com</a>
+</p>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+---
+
+[Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) are how Claude and other agents pick up task-specific know-how on demand, and thousands are now published on GitHub. **AgentSkillsPro** checks them: is a skill well-formed, is it safe, and will a model actually follow it?
+
+### What we build
+
+| tool | what it does | registry |
+|---|---|---|
+| **[pruf](https://github.com/agentskillspro/pruf)** | Find out why your skill doesn't fire, and fix it: validation, linting and tracing for `SKILL.md`. Offline, no account. | [pruf-registry](https://github.com/agentskillspro/pruf-registry) |
+| **[kungfu](https://github.com/agentskillspro/kungfu)** | Know a skill is safe before your team runs it: scan, sandbox and serve Agent Skills. | [kungfu-registry](https://github.com/agentskillspro/kungfu-registry) |
+| **[serum](https://github.com/agentskillspro/serum)** | Know which LLM to ship for your domain: rank models and gate CI on behaviour regressions, scored as an Alignment Quotient. | [serum-registry](https://github.com/agentskillspro/serum-registry) |
+| **[skillterm](https://github.com/agentskillspro/skillterm)** | Make your coding agent fluent in any CLI: generate and install Agent Skills for the tools you use. | [skillterm-registry](https://github.com/agentskillspro/skillterm-registry) |
+| **asp** | The AgentSkillsPro CLI: install, verify and buy Agent Skills from the marketplace. *Open source soon.* | |
+
+### Open data
+
+We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724 judged evaluations** across **34 LLMs**. All of it is on Hugging Face:
+
+| dataset | what's in it |
+|---|---|
+| [**skills-corpus**](https://huggingface.co/datasets/agentskillspro/skills-corpus) | Every skill's licence, pruf quality, kungfu scan and topic, plus full text where the licence allows |
+| [**skill-eval-cases**](https://huggingface.co/datasets/agentskillspro/skill-eval-cases) | A trigger, task and rubric per skill: the inputs to the eval |
+| [**skill-eval-runs**](https://huggingface.co/datasets/agentskillspro/skill-eval-runs) | Judged runs: did the model use the skill, and how good was the result? |
+| [**skill-use-leaderboard**](https://huggingface.co/datasets/agentskillspro/skill-use-leaderboard) | Which LLMs best use Agent Skills |
+| [**serum-grounded**](https://huggingface.co/datasets/agentskillspro/serum-grounded) | Alignment on scenarios grounded in real regulations, across 26 industries |
+
+**Findings so far:**
+- 93% of public skills pass pruf's structural checks, 20% are flagged by kungfu for review, and 30% carry no usable licence.
+- Among models scored on at least 1,000 skills, activation rates run from 14% to 61%. `minimax-m2.5` uses skills best.
+- Only 4 of 33 models reach GOOD on regulation-grounded alignment.
+
+<sub>Skill authors: if you'd like your skill removed from the datasets, email contact@agentskillspro.com.</sub>
