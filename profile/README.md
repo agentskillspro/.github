@@ -26,7 +26,7 @@ We lint, security-scan and evaluate public <code>SKILL.md</code> across LLMs, an
 | **[kungfu](https://github.com/agentskillspro/kungfu)** | Know a skill is safe before your team runs it: scan, sandbox and serve Agent Skills. | [kungfu-registry](https://github.com/agentskillspro/kungfu-registry) |
 | **[serum](https://github.com/agentskillspro/serum)** | Know which LLM to ship for your domain: rank models and gate CI on behaviour regressions, scored as an Alignment Quotient. | [serum-registry](https://github.com/agentskillspro/serum-registry) |
 | **[skillterm](https://github.com/agentskillspro/skillterm)** | Make your coding agent fluent in any CLI: generate and install Agent Skills for the tools you use. | [skillterm-registry](https://github.com/agentskillspro/skillterm-registry) |
-| **asp** | The AgentSkillsPro CLI: install, verify and buy Agent Skills from the marketplace. *Open source soon.* | |
+| **[asp](https://github.com/agentskillspro/asp)** | The AgentSkillsPro CLI: find, verify and install Agent Skills where Claude Code loads them, and publish your own. Signed bundles, offline security scan. `npx agentskillspro` | |
 
 ### Open data
 
