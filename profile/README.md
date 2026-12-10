@@ -43,7 +43,7 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 
 **Findings so far:**
 - 93% of public skills pass pruf's structural checks, 20% are flagged by kungfu for review, and 30% carry no usable licence.
-- Among models scored on at least 1,000 skills, activation rates run from 14% to 61%. `minimax-m2.5` uses skills best.
+- Compared like for like (16 models on the same 7,050 skills), activation rates run from 7% to 38%. `mistral-large-3:675b` uses skills best.
 - Only 4 of 33 models reach GOOD on regulation-grounded alignment.
 
 <sub>Skill authors: if you'd like your skill removed from the datasets, email contact@agentskillspro.com.</sub>
