@@ -30,6 +30,15 @@ We lint, security-scan and evaluate public <code>SKILL.md</code> across LLMs, an
 | **[skillsdbg](https://github.com/agentskillspro/skillsdbg)** | See what your Agent Skill sends to the model, rendered the way Claude Code renders it, and fix what breaks it before your users hit it. A language server, debugger and MCP server for `SKILL.md`, with safe auto-fixes; `skillsdbg setup` lets Claude Code and Codex check and fix skills on their own. `npx @agentskillspro/skillsdbg` | |
 | **[asp](https://github.com/agentskillspro/asp)** | The AgentSkillsPro CLI: find, verify and install Agent Skills where Claude Code loads them, and publish your own. Signed bundles, offline security scan. `npx agentskillspro` | |
 
+### Contribute
+
+Everything is open source, and contributions are welcome. You don't need to know Rust: one `SKILL.md` or one test battery is a real contribution.
+
+- **Add a skill or a test battery:** [skillterm-registry](https://github.com/agentskillspro/skillterm-registry/blob/main/CONTRIBUTING.md#add-a-skill) (CLI skills), [pruf-registry](https://github.com/agentskillspro/pruf-registry/blob/main/CONTRIBUTING.md#add-a-skill), [kungfu-registry](https://github.com/agentskillspro/kungfu-registry/blob/main/CONTRIBUTING.md#add-a-skill) and [serum-registry](https://github.com/agentskillspro/serum-registry/blob/main/CONTRIBUTING.md#add-a-test-battery) (domain test batteries). Wanted skills are labelled [`skill-request`](https://github.com/search?q=org%3Aagentskillspro+label%3Askill-request+is%3Aissue+is%3Aopen&type=issues).
+- **Pick an issue** from the [public roadmap board](https://github.com/orgs/agentskillspro/projects/1): look for `good first issue`, `help wanted` and `agent-ready`.
+- **Take on a research question** about how skills trigger, what they cost and how safe they are: see [RESEARCH.md](https://github.com/agentskillspro/.github/blob/main/RESEARCH.md).
+- Read the [call for contributors](https://github.com/agentskillspro/.github/discussions/3) and the [contributing guide](https://github.com/agentskillspro/.github/blob/main/CONTRIBUTING.md). If you'd like guidance, join the [Open Source Mentorship Programme](https://github.com/agentskillspro/.github/discussions/2).
+
 ### Open data
 
 We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724 judged evaluations** across **34 LLMs**. All of it is on Hugging Face:
