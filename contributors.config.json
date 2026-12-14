@@ -1,0 +1,10 @@
+{
+  "org": "agentskillspro",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/orgs/agentskillspro/projects/1",
+  "discussions_url": "https://github.com/orgs/agentskillspro/discussions",
+  "max": 100
+}

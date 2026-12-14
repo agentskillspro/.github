@@ -57,3 +57,8 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 - Only 4 of 33 models reach GOOD on regulation-grounded alignment.
 
 <sub>Skill authors: if you'd like your skill removed from the datasets, email contact@agentskillspro.com.</sub>
+
+## Contributors
+
+<!-- contributors:start -->
+<!-- contributors:end -->
