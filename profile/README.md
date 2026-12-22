@@ -64,8 +64,9 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 
 <p align="left">
 <a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
-<a href="https://github.com/anushkasingh-commits"><img src="https://github.com/anushkasingh-commits.png?size=96" width="48" height="48" alt="anushkasingh-commits" title="anushkasingh-commits"></a>
 <a href="https://github.com/shreyashkaushal42111-beep"><img src="https://github.com/shreyashkaushal42111-beep.png?size=96" width="48" height="48" alt="shreyashkaushal42111-beep" title="shreyashkaushal42111-beep"></a>
+<a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
+<a href="https://github.com/anushkasingh-commits"><img src="https://github.com/anushkasingh-commits.png?size=96" width="48" height="48" alt="anushkasingh-commits" title="anushkasingh-commits"></a>
 <a href="https://github.com/ayushdwivedi-stack"><img src="https://github.com/ayushdwivedi-stack.png?size=96" width="48" height="48" alt="ayushdwivedi-stack" title="ayushdwivedi-stack"></a>
 <a href="https://github.com/shiroha777777"><img src="https://github.com/shiroha777777.png?size=96" width="48" height="48" alt="shiroha777777" title="shiroha777777"></a>
 <a href="https://github.com/ZYZ666-RGB"><img src="https://github.com/ZYZ666-RGB.png?size=96" width="48" height="48" alt="ZYZ666-RGB" title="ZYZ666-RGB"></a>
