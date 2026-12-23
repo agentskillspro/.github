@@ -39,6 +39,26 @@ Everything is open source, and contributions are welcome. You don't need to know
 - **Take on a research question** about how skills trigger, what they cost and how safe they are: see [RESEARCH.md](https://github.com/agentskillspro/.github/blob/main/RESEARCH.md).
 - Read the [call for contributors](https://github.com/agentskillspro/.github/discussions/3) and the [contributing guide](https://github.com/agentskillspro/.github/blob/main/CONTRIBUTING.md). If you'd like guidance, join the [Open Source Mentorship Programme](https://github.com/agentskillspro/.github/discussions/2).
 
+### Pick a track
+
+New here? Pick the kind of work you enjoy. Each link is a search of open `good first issue` issues:
+
+- **Write a skill or a test battery.** [Registry issues](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+repo%3Aagentskillspro%2Fpruf-registry+repo%3Aagentskillspro%2Fskillterm-registry+repo%3Aagentskillspro%2Fserum-registry+repo%3Aagentskillspro%2Fkungfu-registry&type=issues) in pruf-registry, skillterm-registry, serum-registry and kungfu-registry. See also [`skill-request`](https://github.com/search?q=org%3Aagentskillspro+is%3Aissue+is%3Aopen+label%3Askill-request&type=issues).
+- **No code: docs, examples and listings.** [Docs and listing issues](https://github.com/search?q=org%3Aagentskillspro+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3Adocumentation%2Cdocs%2Clisting&type=issues) across every project, including the awesome lists.
+- **Rust.** [pruf, kungfu, serum, skillterm, skillsdbg, skillsarena and asp](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Aagentskillspro%2Fpruf+repo%3Aagentskillspro%2Fkungfu+repo%3Aagentskillspro%2Fserum+repo%3Aagentskillspro%2Fskillterm+repo%3Aagentskillspro%2Fskillsdbg+repo%3Aagentskillspro%2Fskillsarena+repo%3Aagentskillspro%2Fasp&type=issues).
+- **Python and JavaScript.** [promptel and blogus](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Aagentskillspro%2Fpromptel+repo%3Aagentskillspro%2Fblogus&type=issues).
+
+### Finished one? Try a second project
+
+A second project is the quickest way to learn how the pieces fit:
+
+- **A tool and its registry:** pruf, kungfu, serum and skillterm each have a registry of skills or test batteries. Fixed something in the tool? Add an entry to its registry, or the other way round.
+- **asp and kungfu:** asp talks to a self-hosted kungfu server the same way it talks to the public marketplace, so the two share a lot of ground.
+- **promptel with pruf and serum:** promptel scores the skills it compiles with pruf's rules, and serum can score a promptel program across models.
+- **[`integration` issues](https://github.com/search?q=org%3Aagentskillspro+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues)** connect a project to the tools people already use.
+
+Merged work is credited on the wall below, and you can list yourself in **[AgentSkillsPro talent](https://github.com/agentskillspro/talent)** with your merged pull requests as proof of work. Tips: [Standing out as an AgentSkillsPro contributor](https://github.com/agentskillspro/.github/blob/main/STANDING-OUT.md).
+
 ### Open data
 
 We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724 judged evaluations** across **34 LLMs**. All of it is on Hugging Face:
