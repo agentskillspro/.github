@@ -90,6 +90,7 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 <a href="https://github.com/Juste012"><img src="https://github.com/Juste012.png?size=96" width="48" height="48" alt="Juste012" title="Juste012"></a>
 <a href="https://github.com/shreyashkaushal42111-beep"><img src="https://github.com/shreyashkaushal42111-beep.png?size=96" width="48" height="48" alt="shreyashkaushal42111-beep" title="shreyashkaushal42111-beep"></a>
 <a href="https://github.com/atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7" title="atirupati7"></a>
+<a href="https://github.com/DattaDhebe"><img src="https://github.com/DattaDhebe.png?size=96" width="48" height="48" alt="DattaDhebe" title="DattaDhebe"></a>
 <a href="https://github.com/zaiduuxd"><img src="https://github.com/zaiduuxd.png?size=96" width="48" height="48" alt="zaiduuxd" title="zaiduuxd"></a>
 <a href="https://github.com/anushkasingh-commits"><img src="https://github.com/anushkasingh-commits.png?size=96" width="48" height="48" alt="anushkasingh-commits" title="anushkasingh-commits"></a>
 <a href="https://github.com/ayushdwivedi-stack"><img src="https://github.com/ayushdwivedi-stack.png?size=96" width="48" height="48" alt="ayushdwivedi-stack" title="ayushdwivedi-stack"></a>
@@ -99,7 +100,6 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 <a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
 <a href="https://github.com/pluginmd"><img src="https://github.com/pluginmd.png?size=96" width="48" height="48" alt="pluginmd" title="pluginmd"></a>
 <a href="https://github.com/zakehowell"><img src="https://github.com/zakehowell.png?size=96" width="48" height="48" alt="zakehowell" title="zakehowell"></a>
-<a href="https://github.com/DattaDhebe"><img src="https://github.com/DattaDhebe.png?size=96" width="48" height="48" alt="DattaDhebe" title="DattaDhebe"></a>
 <a href="https://github.com/piyushkumarr16"><img src="https://github.com/piyushkumarr16.png?size=96" width="48" height="48" alt="piyushkumarr16" title="piyushkumarr16"></a>
 <a href="https://github.com/half-programmer"><img src="https://github.com/half-programmer.png?size=96" width="48" height="48" alt="half-programmer" title="half-programmer"></a>
 </p>
