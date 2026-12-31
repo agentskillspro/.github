@@ -98,9 +98,9 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 <a href="https://github.com/ZYZ666-RGB"><img src="https://github.com/ZYZ666-RGB.png?size=96" width="48" height="48" alt="ZYZ666-RGB" title="ZYZ666-RGB"></a>
 <a href="https://github.com/dantebo3010"><img src="https://github.com/dantebo3010.png?size=96" width="48" height="48" alt="dantebo3010" title="dantebo3010"></a>
 <a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
-<a href="https://github.com/pluginmd"><img src="https://github.com/pluginmd.png?size=96" width="48" height="48" alt="pluginmd" title="pluginmd"></a>
 <a href="https://github.com/zakehowell"><img src="https://github.com/zakehowell.png?size=96" width="48" height="48" alt="zakehowell" title="zakehowell"></a>
 <a href="https://github.com/piyushkumarr16"><img src="https://github.com/piyushkumarr16.png?size=96" width="48" height="48" alt="piyushkumarr16" title="piyushkumarr16"></a>
+<a href="https://github.com/AnasBedr"><img src="https://github.com/AnasBedr.png?size=96" width="48" height="48" alt="AnasBedr" title="AnasBedr"></a>
 <a href="https://github.com/half-programmer"><img src="https://github.com/half-programmer.png?size=96" width="48" height="48" alt="half-programmer" title="half-programmer"></a>
 </p>
 
