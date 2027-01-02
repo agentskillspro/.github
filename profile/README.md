@@ -80,6 +80,8 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/agentskillspro/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">
