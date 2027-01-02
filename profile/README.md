@@ -83,14 +83,14 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 <!-- contributors:start -->
 
 <p align="left">
-<a href="https://github.com/jeremyjpj0916"><img src="https://github.com/jeremyjpj0916.png?size=96" width="48" height="48" alt="jeremyjpj0916" title="jeremyjpj0916"></a>
 <a href="https://github.com/hodosbuild"><img src="https://github.com/hodosbuild.png?size=96" width="48" height="48" alt="hodosbuild" title="hodosbuild"></a>
+<a href="https://github.com/jeremyjpj0916"><img src="https://github.com/jeremyjpj0916.png?size=96" width="48" height="48" alt="jeremyjpj0916" title="jeremyjpj0916"></a>
+<a href="https://github.com/Juste012"><img src="https://github.com/Juste012.png?size=96" width="48" height="48" alt="Juste012" title="Juste012"></a>
 <a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
 <a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
-<a href="https://github.com/Juste012"><img src="https://github.com/Juste012.png?size=96" width="48" height="48" alt="Juste012" title="Juste012"></a>
+<a href="https://github.com/atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7" title="atirupati7"></a>
 <a href="https://github.com/AnasBedr"><img src="https://github.com/AnasBedr.png?size=96" width="48" height="48" alt="AnasBedr" title="AnasBedr"></a>
 <a href="https://github.com/shreyashkaushal42111-beep"><img src="https://github.com/shreyashkaushal42111-beep.png?size=96" width="48" height="48" alt="shreyashkaushal42111-beep" title="shreyashkaushal42111-beep"></a>
-<a href="https://github.com/atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7" title="atirupati7"></a>
 <a href="https://github.com/DattaDhebe"><img src="https://github.com/DattaDhebe.png?size=96" width="48" height="48" alt="DattaDhebe" title="DattaDhebe"></a>
 <a href="https://github.com/zaiduuxd"><img src="https://github.com/zaiduuxd.png?size=96" width="48" height="48" alt="zaiduuxd" title="zaiduuxd"></a>
 <a href="https://github.com/anushkasingh-commits"><img src="https://github.com/anushkasingh-commits.png?size=96" width="48" height="48" alt="anushkasingh-commits" title="anushkasingh-commits"></a>
@@ -101,6 +101,11 @@ We tested **37,290 public skills** from **1,026 GitHub repos** and ran **269,724
 <a href="https://github.com/Boulea7"><img src="https://github.com/Boulea7.png?size=96" width="48" height="48" alt="Boulea7" title="Boulea7"></a>
 <a href="https://github.com/zakehowell"><img src="https://github.com/zakehowell.png?size=96" width="48" height="48" alt="zakehowell" title="zakehowell"></a>
 <a href="https://github.com/piyushkumarr16"><img src="https://github.com/piyushkumarr16.png?size=96" width="48" height="48" alt="piyushkumarr16" title="piyushkumarr16"></a>
+<a href="https://github.com/kally-xy"><img src="https://github.com/kally-xy.png?size=96" width="48" height="48" alt="kally-xy" title="kally-xy"></a>
+<a href="https://github.com/keisha-jpg"><img src="https://github.com/keisha-jpg.png?size=96" width="48" height="48" alt="keisha-jpg" title="keisha-jpg"></a>
+<a href="https://github.com/gavloz-dev"><img src="https://github.com/gavloz-dev.png?size=96" width="48" height="48" alt="gavloz-dev" title="gavloz-dev"></a>
+<a href="https://github.com/HarshSingh-001"><img src="https://github.com/HarshSingh-001.png?size=96" width="48" height="48" alt="HarshSingh-001" title="HarshSingh-001"></a>
+<a href="https://github.com/JoseFernandoMunguiaZertuche"><img src="https://github.com/JoseFernandoMunguiaZertuche.png?size=96" width="48" height="48" alt="JoseFernandoMunguiaZertuche" title="JoseFernandoMunguiaZertuche"></a>
 <a href="https://github.com/half-programmer"><img src="https://github.com/half-programmer.png?size=96" width="48" height="48" alt="half-programmer" title="half-programmer"></a>
 <a href="https://github.com/Exzentttt"><img src="https://github.com/Exzentttt.png?size=96" width="48" height="48" alt="Exzentttt" title="Exzentttt"></a>
 </p>
